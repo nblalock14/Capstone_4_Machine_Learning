@@ -15,7 +15,10 @@ performance and the ability of a model to generalize to unseen data.
 
 ## Google Colab Notebook
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPOSITORY/blob/main/Blalock_Capstone_4_DS201.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nblalock14/Capstone_4_Machine_Learning/blob/main/Blalock_Capstone_4_DS201.ipynb)
+
+[View Completed Notebook on GitHub](https://github.com/nblalock14/Capstone_4_Machine_Learning/blob/main/Blalock_Capstone_4_DS201.ipynb)
+
 
 ## Video Walkthrough
 
